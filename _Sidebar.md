@@ -1,5 +1,6 @@
 [Home](Home)
 ---
+* [Common Structures](CommonStructs)
 * File Formats
  * [mori4game.sav](Mori4game)
  * [mori4gamebk.sav](Mori4game)
