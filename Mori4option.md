@@ -1,7 +1,7 @@
 ## Settings
 |Offset|Data Type|Description|
 |---|---|---|
-|0x0000|Struct|File header; "MOR4OPTI"|
+|0x0000|Struct|[File header; "MOR4OPTI"](CommonStructs#file-header)|
 |0x0080|Byte[4]|Chunk signature "OPTI"|
 |0x0084|Byte|SE volume|
 |0x0085|Byte|BGM volume|
